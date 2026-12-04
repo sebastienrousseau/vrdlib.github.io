@@ -6,21 +6,46 @@ All notable changes to vrdlib.com are documented here.
 
 ## [0.0.2] - Unreleased
 
+### Added
+
+- `scripts/check-seo.py` runs in `make build` and fails on the URL
+  defects Ahrefs Site Audit reports: internal links to `index.html` or
+  `.html`, sitemap entries that are not a page's canonical URL, hreflang
+  and `og:url` values that differ from the canonical, and published URLs
+  on a development host.
+- `make theme-sync`, and a "Layouts match the theme" job in the quality
+  gate that fails when `_layouts/` differs from `themes/vrdlib` in
+  ssg-themes.github.io at the pinned commit.
+
 ### Changed
 
-- Rebuilt the site with Static Site Generator 0.0.69 and the Prism theme,
-  coloured from the vrd logo, replacing the 2024 Shokunin site.
-- Rewrote every page from the vrd repository at version 0.0.14 and the
-  0.0.12 release on crates.io: the site now describes the Xoshiro256++
-  default and the optional PCG, ChaCha20, SIMD and quasi-random backends,
-  instead of the Mersenne Twister-only 0.0.6 API, and no longer suggests
-  the default generator for cryptography.
+- Rebuilt the site with Static Site Generator 0.0.77, the latest
+  release, replacing the 2024 Shokunin site. The layouts come from the
+  `vrdlib` site theme in ssg-themes.github.io, built on Prism and
+  coloured from the vrd logo. With them the site takes the gallery's
+  44px round mode control, masthead links at least 44px wide (WCAG
+  2.5.5), a Display P3 block for the accent and focus colours, and a
+  code comment colour that follows the mode toggle.
+- Rewrote every page from the vrd repository and the 0.0.15 release on
+  crates.io (1 December 2026): the site describes the Xoshiro256++
+  default, the optional PCG, ChaCha20, SIMD and quasi-random backends
+  and the Rust 1.89 minimum, instead of the Mersenne Twister-only 0.0.6
+  API, and no longer suggests the default generator for cryptography.
+- Every page title is 30 to 60 characters and every description 70 to
+  160, the ranges Ahrefs checks; fourteen pages were outside them.
 - `make build` checks colour contrast (WCAG AAA), requires ssg's quality
-  gate at 10/10, verifies every `#fragment` and SRI hash, renders one social
-  image per page and runs `ssg audit`; the Pages workflow builds and deploys
-  the result instead of uploading committed output.
+  gate at 10/10, verifies every `#fragment` and SRI hash, renders one
+  social image per page, checks URLs and runs `ssg audit`; the Pages
+  workflow builds and deploys the result instead of uploading committed
+  output.
 - Removed Google Analytics, reCAPTCHA and the third-party scripts the old
   pages loaded; the site sets no cookies.
+
+### Fixed
+
+- `SECURITY.md` and the security page sent reporters to "the email
+  address in vrd's security policy", which now names only GitHub
+  private vulnerability reporting; both point there.
 
 ## [0.0.1] - 2026-10-26 (merged, not tagged)
 
