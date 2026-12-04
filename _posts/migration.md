@@ -38,7 +38,7 @@ an inclusive upper bound, hence `n - 1`.
 ## From an older vrd
 
 The site you may have read before described vrd 0.0.6, built around the
-Mersenne Twister. Versions 0.0.10 and 0.0.11 changed that:
+Mersenne Twister. Versions 0.0.10 to 0.0.15 changed that:
 
 - `Random::new()` is Xoshiro256++, not the Mersenne Twister. Use
   `Random::new_mersenne_twister()` to keep MT19937.
@@ -51,6 +51,7 @@ Mersenne Twister. Versions 0.0.10 and 0.0.11 changed that:
 - The `logging` feature and the serde_json, YAML and TOML helpers are gone;
   use `serde` directly with the `serde` feature.
 - `Random` no longer derives `Eq`, `Hash`, `Ord` or `PartialOrd`.
+- Since 0.0.15, vrd needs Rust 1.89 or newer (it declared 1.70 before).
 
 The [CHANGELOG](https://github.com/sebastienrousseau/vrd/blob/main/CHANGELOG.md)
 lists every change, release by release.
