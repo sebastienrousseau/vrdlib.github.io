@@ -1,20 +1,30 @@
 ---
 name: "vrd"
 short_name: "vrd"
-title: "Changelog: vrd releases up to 0.0.14 | vrd"
-description: "What changed in vrd's recent releases, from the Xoshiro256++ rewrite in 0.0.10 to 0.0.14, with links to the full changelog."
-keywords: "vrd changelog, vrd releases, vrd 0.0.12, vrd 0.0.11, vrd 0.0.10"
+title: "Changelog: vrd releases up to 0.0.15 | vrd"
+description: "What changed in vrd's recent releases, from the Xoshiro256++ rewrite in 0.0.10 to 0.0.15, with links to the full changelog."
+keywords: "vrd changelog, vrd releases, vrd 0.0.15, vrd 0.0.12, vrd 0.0.11, vrd 0.0.10"
 author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+date: "2026-12-04"
+news_publication_date: "2026-12-04"
 layout: "page"
 language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Changelog"
-headline: "vrd releases up to 26 October 2026"
+headline: "vrd releases up to 1 December 2026"
 lead: "The recent releases, summarised from the project's CHANGELOG.md, dated by crates.io and GitHub."
 ---
+## 0.0.15, 1 December 2026
+
+- The minimum Rust version is 1.89 (was 1.70 in the manifest; rand 0.10
+  already needed 1.85). No API change, and the output for a given seed is
+  the same as in 0.0.12.
+- `chacha20` moves off the yanked 0.10.0 to 0.10.2, and `rand` to 0.10.4.
+- Security reports go first to GitHub's private vulnerability reporting.
+- The first crates.io release since 0.0.12, so it also carries the
+  dependency updates of 0.0.13 and 0.0.14.
+
 ## 0.0.14, 11 October 2026 (GitHub only)
 
 - Dependency update: `rand` 0.10.3. Not published to crates.io.

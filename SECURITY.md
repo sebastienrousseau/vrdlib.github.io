@@ -3,11 +3,11 @@
 # Security Policy
 
 This repository holds the source of vrdlib.com. Report a vulnerability
-in the website, or in the vrd library it describes, privately by the
-email address in the library's
+in the website, or in the vrd library it describes, privately through
+[GitHub's private vulnerability reporting](https://github.com/sebastienrousseau/vrd/security/advisories/new),
+as the library's
 [security policy](https://github.com/sebastienrousseau/vrd/security/policy)
-or through
-[GitHub's advisory form](https://github.com/sebastienrousseau/vrd/security/advisories/new).
+asks.
 Machine-readable disclosure metadata lives at
 [`/.well-known/security.txt`](.well-known/security.txt) per
 [RFC 9116](https://www.rfc-editor.org/rfc/rfc9116).

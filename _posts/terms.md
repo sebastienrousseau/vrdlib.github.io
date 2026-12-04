@@ -1,7 +1,7 @@
 ---
 name: "vrd"
 short_name: "vrd"
-title: "Terms of use | vrd"
+title: "Terms of use for vrdlib.com and vrd | vrd"
 description: "The terms for using vrdlib.com and the licences that apply to vrd and to this website's source."
 keywords: "vrd terms, vrd licence"
 author: "Sebastien Rousseau"
@@ -28,7 +28,7 @@ with no warranty.
 The source of vrdlib.com is available under Apache-2.0 or MIT, at your
 option, in the
 [vrdlib.github.io repository](https://github.com/sebastienrousseau/vrdlib.github.io).
-Its theme, Prism, is MIT-licensed.
+Its theme is built on Prism, which is MIT-licensed.
 
 ## Anything else?
 

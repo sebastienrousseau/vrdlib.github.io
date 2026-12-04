@@ -1,7 +1,7 @@
 ---
 name: "vrd"
 short_name: "vrd"
-title: "Contributing to vrd | vrd"
+title: "Contributing to vrd: checks and conventions | vrd"
 description: "How to contribute to vrd: the four checks every pull request passes, test coverage, signed commits, commit conventions and how contributions are licensed."
 keywords: "contribute to vrd, vrd pull request, vrd contributing guide"
 author: "Sebastien Rousseau"

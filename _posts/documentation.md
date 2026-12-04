@@ -2,7 +2,7 @@
 name: "vrd"
 short_name: "vrd"
 title: "API guide: methods, backends and Cargo features | vrd"
-description: "A guide to vrd's API: constructors, the methods on Random grouped by job, the backends and their state sizes, every Cargo feature, and where the full reference lives."
+description: "A guide to vrd's API: constructors, the methods on Random grouped by job, the backends and their state sizes, every Cargo feature, and the full reference."
 keywords: "vrd api, vrd Random methods, vrd cargo features, vrd backends"
 author: "Sebastien Rousseau"
 date: "2026-10-26"

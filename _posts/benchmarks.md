@@ -2,7 +2,7 @@
 name: "vrd"
 short_name: "vrd"
 title: "Performance: published timings per backend | vrd"
-description: "Measured vrd timings for u32 and u64 draws per backend, the Ziggurat normal, SIMD byte fills, split and quasi-random points, the machine they were measured on, and how to reproduce them."
+description: "Measured vrd timings per backend for u32 and u64 draws, the Ziggurat normal, SIMD byte fills, split and quasi-random points, and how to reproduce them."
 keywords: "vrd benchmark, Rust rng performance, Xoshiro256++ speed, PCG speed, SIMD fill_bytes"
 author: "Sebastien Rousseau"
 date: "2026-10-26"

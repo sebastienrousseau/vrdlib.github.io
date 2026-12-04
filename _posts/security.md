@@ -1,8 +1,8 @@
 ---
 name: "vrd"
 short_name: "vrd"
-title: "Security: reporting, which backend to trust, and what vrd promises | vrd"
-description: "How to report a vulnerability in vrd, why the default generator must not be used for secrets, when to use the ChaCha20 backend, where unsafe code is allowed, and what vrd does not guarantee."
+title: "Security: reporting, backends and promises | vrd"
+description: "How to report a vulnerability in vrd, why the default generator is not for secrets, when to use ChaCha20, and where unsafe code is allowed."
 keywords: "vrd security, secure random Rust, ChaCha20 vrd, predictable rng, vrd vulnerability report"
 author: "Sebastien Rousseau"
 date: "2026-10-26"
@@ -18,10 +18,10 @@ nav_security: "true"
 ---
 ## How do I report a vulnerability?
 
-Privately, by the email address in vrd's
-[security policy](https://github.com/sebastienrousseau/vrd/security/policy),
-with the subject `vrd security:`, or through
-[GitHub's advisory form](https://github.com/sebastienrousseau/vrd/security/advisories/new).
+Privately, through
+[GitHub's private vulnerability reporting](https://github.com/sebastienrousseau/vrd/security/advisories/new),
+as vrd's [security policy](https://github.com/sebastienrousseau/vrd/security/policy)
+asks.
 Please do not open a public issue. The policy aims to acknowledge a report
 within 72 hours and to give a timeline for a fix within a week. If a
 published version is affected, it is yanked from crates.io and a fixed
@@ -74,9 +74,10 @@ Cargo records the SHA-256 of every crate it downloads in `Cargo.lock` and
 checks it against the registry. To compare by hand:
 
 ```bash
-curl -s https://crates.io/api/v1/crates/vrd/0.0.12 | jq -r '.version.checksum'
+curl -s https://crates.io/api/v1/crates/vrd/0.0.15 | jq -r '.version.checksum'
 ```
 
-vrd releases are not signed yet; the repository's
+The v0.0.15 tag is signed; the crate and release files are not signed
+yet, and the repository's
 [pkg/VERIFY.md](https://github.com/sebastienrousseau/vrd/blob/main/pkg/VERIFY.md)
 describes the signing it plans.

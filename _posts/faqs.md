@@ -2,7 +2,7 @@
 name: "vrd"
 short_name: "vrd"
 title: "Frequently asked questions about vrd | vrd"
-description: "Answers about vrd: what it is, cryptographic security, the Mersenne Twister, the Rust version, reproducible runs, threads, no_std, output stability, versions and the licence."
+description: "Answers about vrd: cryptographic security, the Mersenne Twister, the Rust version, reproducible runs, threads, no_std, output stability and versions."
 keywords: "vrd faq, is vrd secure, vrd mersenne twister, vrd msrv, vrd no_std"
 author: "Sebastien Rousseau"
 date: "2026-10-26"
@@ -30,7 +30,7 @@ Not by default. Since 0.0.10, `Random::new()` uses Xoshiro256++. The Mersenne Tw
 
 ## Which Rust version do I need?
 
-Rust 1.85 or newer. vrd's manifest says 1.70, but the rand 0.10 crate it depends on needs 1.85.
+Rust 1.89 or newer, the minimum vrd's manifest declares since 0.0.15.
 
 ## Can I get the same numbers on every run?
 
@@ -48,9 +48,9 @@ Yes. With default features off, the core builds without std or an allocator; CI 
 
 The project aims to keep the output for a seed the same between patch releases and lists any change by method in the CHANGELOG. Releases 0.0.10 and 0.0.11 changed the output of int, uint, random_range and normal.
 
-## Why is crates.io at 0.0.12 when the repository says 0.0.14?
+## Why are 0.0.13 and 0.0.14 not on crates.io?
 
-Versions 0.0.13 and 0.0.14 updated dependencies only and were tagged on GitHub but not published to crates.io. 0.0.12 has the same API.
+They updated dependencies only and were not published. 0.0.15, on crates.io since 1 December 2026, carries those updates and has the same API as 0.0.12.
 
 ## What does it cost, and under which licence?
 
@@ -90,7 +90,7 @@ Nothing. vrd is free software under the Apache License 2.0 or the MIT licence, a
       "name": "Which Rust version do I need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rust 1.85 or newer. vrd's manifest says 1.70, but the rand 0.10 crate it depends on needs 1.85."
+        "text": "Rust 1.89 or newer, the minimum vrd's manifest declares since 0.0.15."
       }
     },
     {
@@ -127,10 +127,10 @@ Nothing. vrd is free software under the Apache License 2.0 or the MIT licence, a
     },
     {
       "@type": "Question",
-      "name": "Why is crates.io at 0.0.12 when the repository says 0.0.14?",
+      "name": "Why are 0.0.13 and 0.0.14 not on crates.io?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Versions 0.0.13 and 0.0.14 updated dependencies only and were tagged on GitHub but not published to crates.io. 0.0.12 has the same API."
+        "text": "They updated dependencies only and were not published. 0.0.15, on crates.io since 1 December 2026, carries those updates and has the same API as 0.0.12."
       }
     },
     {

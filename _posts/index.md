@@ -2,7 +2,7 @@
 name: "vrd"
 short_name: "vrd"
 title: "vrd: a small, no_std random number generator for Rust"
-description: "vrd is a random number generator library for Rust: Xoshiro256++ by default, with optional Mersenne Twister, PCG, ChaCha20 and quasi-random backends, unbiased ranges, four distributions, and builds for std, no_std and WebAssembly."
+description: "vrd is a random number generator for Rust: Xoshiro256++ by default, optional Mersenne Twister, PCG, ChaCha20 and quasi-random backends, std and no_std."
 keywords: "vrd, Rust random number generator, Xoshiro256++, Mersenne Twister, PCG, ChaCha20, no_std RNG, quasi-random, Sobol, Halton"
 author: "Sebastien Rousseau"
 date: "2026-10-26"
