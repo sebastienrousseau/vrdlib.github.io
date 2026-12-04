@@ -1,7 +1,7 @@
 ---
 name: "vrd"
 short_name: "vrd"
-title: "Contact the vrd project | vrd"
+title: "Contact the vrd project and vrdlib.com | vrd"
 description: "Send a question or feedback about vrd or vrdlib.com. Bugs and feature requests are best filed as GitHub issues, and security reports go privately."
 keywords: "contact vrd, vrd support, vrd feedback"
 author: "Sebastien Rousseau"

@@ -2,7 +2,7 @@
 name: "vrd"
 short_name: "vrd"
 title: "Migrate to vrd from rand, fastrand or an older vrd | vrd"
-description: "How to move from the rand crate or an older vrd release to vrd 0.0.12: the matching calls, the rand traits vrd implements, and the changes that alter output for the same seed."
+description: "How to move from rand or an older vrd release to vrd 0.0.15: the matching calls, the rand traits vrd implements, and the changes to seeded output."
 keywords: "vrd migration, rand to vrd, fastrand to vrd, vrd 0.0.6 upgrade"
 author: "Sebastien Rousseau"
 date: "2026-10-26"

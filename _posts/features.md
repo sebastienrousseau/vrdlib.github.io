@@ -1,8 +1,8 @@
 ---
 name: "vrd"
 short_name: "vrd"
-title: "Features: backends, distributions, reproducible and quasi-random sequences | vrd"
-description: "What vrd does: Xoshiro256++ by default, Mersenne Twister, PCG and ChaCha20 backends, unbiased ranges, four distributions, reproducible sequences, tokens, quasi-random sequences, SIMD byte fills, no_std and WebAssembly."
+title: "Features: backends, distributions and sequences | vrd"
+description: "What vrd does: Xoshiro256++ by default, Mersenne Twister, PCG and ChaCha20 backends, unbiased ranges, distributions, quasi-random sequences and no_std."
 keywords: "vrd features, Xoshiro256++ Rust, Mersenne Twister Rust, PCG Rust, ChaCha20 Rust, Sobol sequence Rust, no_std rng"
 author: "Sebastien Rousseau"
 date: "2026-10-26"
@@ -89,7 +89,7 @@ use vrd::Random;
 
 let mut a = Random::from_u64_seed(0xCAFE_BABE);
 let mut b = Random::from_u64_seed(0xCAFE_BABE);
-assert_eq!(a.rand(), b.rand()); // 2783027749 both times with vrd 0.0.12
+assert_eq!(a.rand(), b.rand()); // 2783027749 both times with vrd 0.0.15
 ```
 
 With the `serde` feature, a generator serialises and restores with its full
@@ -149,7 +149,7 @@ allocator:**
 
 ```toml
 [dependencies]
-vrd = { version = "0.0.12", default-features = false }
+vrd = { version = "0.0.15", default-features = false }
 ```
 
 Seed it yourself with `Random::from_seed` or `Random::from_u64_seed`, since

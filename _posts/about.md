@@ -2,7 +2,7 @@
 name: "vrd"
 short_name: "vrd"
 title: "About vrd and its author, Sebastien Rousseau | vrd"
-description: "Who builds vrd, and the facts about the project: its crate, licence, Rust version, latest release, versioning policy and where its source and security policy live."
+description: "Who builds vrd, and its facts: the crate, licence, Rust version, latest release, versioning policy, and where its source and security policy live."
 keywords: "vrd author, sebastien rousseau, vrd licence, vrd versions"
 author: "Sebastien Rousseau"
 date: "2026-10-26"
@@ -29,10 +29,10 @@ April 2026 replaced the Mersenne Twister default with Xoshiro256++.
 | :--- | :--- |
 | **Crate** | `vrd` on crates.io, with a small `vrd` command |
 | **Language** | Rust, 2021 edition |
-| **Rust version** | 1.85 or newer in practice; the manifest declares 1.70 |
+| **Rust version** | 1.89 or newer, declared in the manifest since 0.0.15 |
 | **Licence** | Apache-2.0 or MIT, at your option |
-| **Latest release on crates.io** | [0.0.12](https://crates.io/crates/vrd/0.0.12), 28 May 2026 |
-| **Latest tag** | [v0.0.14](https://github.com/sebastienrousseau/vrd/releases/tag/v0.0.14), 11 October 2026, dependency updates only |
+| **Latest release on crates.io** | [0.0.15](https://crates.io/crates/vrd/0.0.15), 1 December 2026 |
+| **Latest tag** | [v0.0.15](https://github.com/sebastienrousseau/vrd/releases/tag/v0.0.15), 1 December 2026, signed |
 | **Source** | [github.com/sebastienrousseau/vrd](https://github.com/sebastienrousseau/vrd) |
 | **API reference** | [docs.rs/vrd](https://docs.rs/vrd) |
 | **Security policy** | [SECURITY.md](https://github.com/sebastienrousseau/vrd/security/policy) |

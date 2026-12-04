@@ -1,7 +1,7 @@
 ---
 name: "vrd"
 short_name: "vrd"
-title: "Getting started with vrd: add the crate and draw a first number | vrd"
+title: "Getting started with vrd: add it, draw a number | vrd"
 description: "Add vrd to a Rust project, draw integers, floats and choices, seed it for a reproducible sequence, pick a backend, and build it for no_std."
 keywords: "vrd getting started, cargo add vrd, Rust random number example, seeded rng Rust"
 author: "Sebastien Rousseau"
@@ -18,9 +18,7 @@ nav_docs: "true"
 ---
 ## What do I need?
 
-Rust 1.85 or newer. vrd's manifest declares 1.70, but the `rand` 0.10 crate
-it depends on needs 1.85: on Rust 1.80 the build stops while reading
-`rand_core`'s manifest, and on 1.85 it succeeds.
+Rust 1.89 or newer, the minimum vrd's manifest declares since 0.0.15.
 
 ## How do I add it?
 
@@ -32,10 +30,10 @@ or in `Cargo.toml`:
 
 ```toml
 [dependencies]
-vrd = "0.0.12"
+vrd = "0.0.15"
 ```
 
-0.0.12 is the latest release on crates.io. The default feature is `std`,
+0.0.15 is the latest release on crates.io. The default feature is `std`,
 which turns on `alloc`.
 
 ## How do I draw numbers?
@@ -65,7 +63,7 @@ Seed the generator yourself:
 use vrd::Random;
 
 let mut rng = Random::from_u64_seed(0xCAFE_BABE);
-let first = rng.rand(); // 2783027749 with vrd 0.0.12
+let first = rng.rand(); // 2783027749 with vrd 0.0.15
 ```
 
 `Random::from_seed([u8; 32])` takes a 32-byte seed instead. Neither
@@ -86,7 +84,7 @@ let token = secure.base64_token(32);
 
 ```toml
 [dependencies]
-vrd = { version = "0.0.12", features = ["pcg", "crypto"] }
+vrd = { version = "0.0.15", features = ["pcg", "crypto"] }
 ```
 
 ## How do I build for an embedded target?
@@ -95,7 +93,7 @@ Turn off the default features and seed manually:
 
 ```toml
 [dependencies]
-vrd = { version = "0.0.12", default-features = false }
+vrd = { version = "0.0.15", default-features = false }
 ```
 
 ```rust
