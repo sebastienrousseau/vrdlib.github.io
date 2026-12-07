@@ -46,6 +46,11 @@ All notable changes to vrdlib.com are documented here.
 - `SECURITY.md` and the security page sent reporters to "the email
   address in vrd's security policy", which now names only GitHub
   private vulnerability reporting; both point there.
+- `reuse lint` failed: `LICENSES/` held a README and a renamed MIT
+  text instead of SPDX licence texts, and 37 files lacked copyright or
+  licensing data. `LICENSES/` now holds `Apache-2.0.txt` and `MIT.txt`,
+  `REUSE.toml` covers the files that cannot carry a header (the Prism
+  theme files as MIT), and the Prism notice moves to `THIRD-PARTY.md`.
 
 ## [0.0.1] - 2026-10-26 (merged, not tagged)
 
