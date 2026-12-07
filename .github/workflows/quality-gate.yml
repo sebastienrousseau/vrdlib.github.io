@@ -39,6 +39,23 @@ jobs:
       - name: Build and audit
         run: make build
 
+  # REUSE licensing data: every file has copyright and licence
+  # information (an SPDX header or REUSE.toml), and LICENSES/ holds
+  # only SPDX licence texts. reuse 6.3.0 approved 2026-12-07 (README,
+  # Development).
+  licensing:
+    name: REUSE licensing data
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: REUSE lint
+        run: pipx run --spec reuse==6.3.0 reuse lint
+
   # The layouts come from themes/vrdlib in ssg-themes.github.io. Check
   # the theme out at a pinned commit and fail when the committed _layouts/
   # differ from it, so a layout change made here without the theme change

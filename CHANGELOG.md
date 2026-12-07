@@ -51,6 +51,8 @@ All notable changes to vrdlib.com are documented here.
   licensing data. `LICENSES/` now holds `Apache-2.0.txt` and `MIT.txt`,
   `REUSE.toml` covers the files that cannot carry a header (the Prism
   theme files as MIT), and the Prism notice moves to `THIRD-PARTY.md`.
+  A `licensing` job in `quality-gate.yml` runs `reuse lint` (reuse
+  6.3.0) on every pull request so it stays compliant.
 
 ## [0.0.1] - 2026-10-26 (merged, not tagged)
 

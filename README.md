@@ -185,7 +185,10 @@ make screenshot  # render static/images/screenshot.png from the build
 make clean       # remove build output
 ```
 
-`.github/workflows/quality-gate.yml` runs `make build` on every pull request.
+`.github/workflows/quality-gate.yml` runs `make build` and `reuse lint`
+on every pull request. `reuse` 6.3.0, run with `pipx run`, is the one CI
+tool beyond ssg, approved by the maintainer on 2026-12-07; run the same
+check locally with `pipx run --spec reuse==6.3.0 reuse lint`.
 `.github/workflows/pages.yml` runs it on `main` and deploys `docs/` to
 GitHub Pages.
 
