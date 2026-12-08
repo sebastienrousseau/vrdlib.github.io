@@ -53,13 +53,22 @@ class HeadParser(HTMLParser):
         a = dict(attrs)
         self.urls.extend(v for k, v in attrs if k in URL_ATTRS and v)
         self._in_jsonld = tag == "script" and a.get("type") == "application/ld+json"
-        if tag == "a" and a.get("href"):
+        handler = getattr(self, f"_start_{tag}", None)
+        if handler:
+            handler(a)
+
+    def _start_a(self, a):
+        if a.get("href"):
             self.links.append(a["href"])
-        elif tag == "link" and a.get("rel") == "canonical":
+
+    def _start_link(self, a):
+        if a.get("rel") == "canonical":
             self.canonical = a.get("href")
-        elif tag == "link" and "hreflang" in a:
+        elif "hreflang" in a:
             self.hreflangs.append(a.get("href") or "")
-        elif tag == "meta" and a.get("property") == "og:url":
+
+    def _start_meta(self, a):
+        if a.get("property") == "og:url":
             self.og_url = a.get("content")
 
     def handle_endtag(self, tag):
