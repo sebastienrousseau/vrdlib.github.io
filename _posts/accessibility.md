@@ -2,7 +2,7 @@
 name: "vrd"
 short_name: "vrd"
 title: "Accessibility statement for vrdlib.com | vrd"
-description: "How vrdlib.com is built to be accessible, how it is checked on every build, and how to report a barrier."
+description: "How vrdlib.com is built to be accessible (WCAG 2.2 AAA contrast), how it is checked on every build, and how to report a barrier."
 keywords: "vrd accessibility, accessibility statement"
 author: "Sebastien Rousseau"
 date: "2026-10-26"

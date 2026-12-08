@@ -42,6 +42,8 @@ All notable changes to vrdlib.com are documented here.
   complexity ceilings (cyclomatic 10, cognitive 15, 60 lines).
 - The privacy and "Made with SSG" pages name Cloudflare as the host.
 - `security.txt` expires on 30 November 2027, under a year ahead.
+- The accessibility and terms page descriptions are 110 characters or
+  more, the lower bound of WEBSITE-STANDARD section 4.
 
 - Rebuilt the site with Static Site Generator 0.0.77, the latest
   release, replacing the 2024 Shokunin site. The layouts come from the

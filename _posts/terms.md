@@ -2,7 +2,7 @@
 name: "vrd"
 short_name: "vrd"
 title: "Terms of use for vrdlib.com and vrd | vrd"
-description: "The terms for using vrdlib.com and the licences that apply to vrd and to this website's source."
+description: "The terms for using vrdlib.com, and the Apache-2.0 or MIT licences that apply to the vrd library and to this website's source."
 keywords: "vrd terms, vrd licence"
 author: "Sebastien Rousseau"
 date: "2026-10-26"
