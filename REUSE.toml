@@ -1,0 +1,48 @@
+# SPDX-FileCopyrightText: 2026 Sebastien Rousseau
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+#
+# Licensing data for the REUSE specification. Files that carry an SPDX
+# header keep it; this covers the files whose format has no room for
+# one (images, front-matter pages, plain-text data) and the theme.
+version = 1
+
+# The site's own source: pages, templates written for the site, CI and
+# configuration.
+[[annotations]]
+path = ["**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2024-2026 Sebastien Rousseau"
+SPDX-License-Identifier = "Apache-2.0 OR MIT"
+
+# Files from the Prism theme (MIT, LICENSES/MIT.txt; the theme's notice
+# is in THIRD-PARTY.md, which says which files are Prism's and which are
+# adapted).
+[[annotations]]
+path = [
+  "_layouts/404.html",
+  "_layouts/base.html",
+  "_layouts/contact.html",
+  "_layouts/main.js",
+  "_layouts/page.html",
+  "_layouts/skeletonic.min.css",
+  "_layouts/styles.css",
+  "_layouts/theme-init.js",
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Sebastien Rousseau"
+SPDX-License-Identifier = "MIT"
+
+# Binary and static assets: the vrd logo and the README screenshot of
+# this site, both the maintainer's.
+[[annotations]]
+path = ["static/logo.svg", "static/images/screenshot.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "2024-2026 Sebastien Rousseau"
+SPDX-License-Identifier = "Apache-2.0 OR MIT"
+
+# Licence texts and one-line data files carry no header by design.
+[[annotations]]
+path = ["LICENSE", "LICENSE-APACHE", "LICENSE-MIT", "VERSION", "robots.txt", ".well-known/security.txt"]
+precedence = "override"
+SPDX-FileCopyrightText = "2024-2026 Sebastien Rousseau"
+SPDX-License-Identifier = "Apache-2.0 OR MIT"

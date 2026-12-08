@@ -1,8 +1,8 @@
 ---
 name: "vrd"
 short_name: "vrd"
-title: "Security: reporting, which backend to trust, and what vrd promises | vrd"
-description: "How to report a vulnerability in vrd, why the default generator must not be used for secrets, when to use the ChaCha20 backend, where unsafe code is allowed, and what vrd does not guarantee."
+title: "Security: reporting, backends and promises | vrd"
+description: "How to report a vulnerability in vrd, why the default generator is not for secrets, when to use ChaCha20, and where unsafe code is allowed."
 keywords: "vrd security, secure random Rust, ChaCha20 vrd, predictable rng, vrd vulnerability report"
 author: "Sebastien Rousseau"
 date: "2026-10-26"
@@ -15,13 +15,64 @@ eyebrow: "Security"
 headline: "Which generator to trust with what"
 lead: "vrd is fast by default and secure only when you ask. This page says where the line is."
 nav_security: "true"
+brand_name: "vrd"
+brand_id: "vrd"
+logo_url: "/logo.svg"
+product_description: "Random number generator library for Rust: Xoshiro256++ by default, with optional Mersenne Twister, PCG, ChaCha20 and quasi-random backends, for std, no_std and WebAssembly."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://www.apache.org/licenses/LICENSE-2.0\", \"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://github.com/sebastienrousseau/vrd"
+package_url: "https://crates.io/crates/vrd"
+api_docs_url: "https://docs.rs/vrd"
+author_type: "Person"
+author_name: "Sebastien Rousseau"
+author_url: "https://sebastienrousseau.com/"
+author_same_as: "[\"https://github.com/sebastienrousseau\"]"
+footer_feature_1_anchor: "xoshiro256-by-default"
+footer_feature_1_label: "Xoshiro256++"
+footer_feature_2_anchor: "choosing-a-backend"
+footer_feature_2_label: "Backends"
+footer_feature_3_anchor: "distributions"
+footer_feature_3_label: "Distributions"
+footer_feature_4_anchor: "reproducible-sequences"
+footer_feature_4_label: "Reproducible sequences"
+footer_feature_5_anchor: "quasi-random-sequences"
+footer_feature_5_label: "Quasi-random sequences"
+footer_feature_6_anchor: "no-std-embedded-and-webassembly"
+footer_feature_6_label: "no_std and WebAssembly"
+api_docs_label: "API reference on docs.rs"
+package_label: "vrd on crates.io"
+repo_label: "Source on GitHub"
+copyright_year: "2026"
+copyright_url: "https://sebastienrousseau.com/"
+copyright_holder: "Sebastien Rousseau"
+licence_note: "vrd is free software under the Apache License 2.0 or the MIT licence, at your option."
+footer_tagline: "Made with ❤️ in London."
+nav_feature_1_anchor: "xoshiro256-by-default"
+nav_feature_1_title: "Xoshiro256++ by default"
+nav_feature_1_desc: "32 bytes of state, seeded from the OS."
+nav_feature_2_anchor: "choosing-a-backend"
+nav_feature_2_title: "Five backends"
+nav_feature_2_desc: "Mersenne Twister, PCG32, PCG64 and ChaCha20 too."
+nav_feature_3_anchor: "reproducible-sequences"
+nav_feature_3_title: "Reproducible sequences"
+nav_feature_3_desc: "Seeds, snapshots and split streams."
+nav_feature_4_anchor: "no-std-embedded-and-webassembly"
+nav_feature_4_title: "no_std and WebAssembly"
+nav_feature_4_desc: "Cortex-M and wasm32 builds checked in CI."
+nav_start_desc: "Add the crate and draw a first number."
+nav_guide_desc: "Methods, backends and Cargo features."
+nav_migration_desc: "From rand, fastrand or an older vrd."
+nav_performance_desc: "Published timings per backend."
+form_origin: "https://formspree.io"
 ---
 ## How do I report a vulnerability?
 
-Privately, by the email address in vrd's
-[security policy](https://github.com/sebastienrousseau/vrd/security/policy),
-with the subject `vrd security:`, or through
-[GitHub's advisory form](https://github.com/sebastienrousseau/vrd/security/advisories/new).
+Privately, through
+[GitHub's private vulnerability reporting](https://github.com/sebastienrousseau/vrd/security/advisories/new),
+as vrd's [security policy](https://github.com/sebastienrousseau/vrd/security/policy)
+asks.
 Please do not open a public issue. The policy aims to acknowledge a report
 within 72 hours and to give a timeline for a fix within a week. If a
 published version is affected, it is yanked from crates.io and a fixed
@@ -74,9 +125,10 @@ Cargo records the SHA-256 of every crate it downloads in `Cargo.lock` and
 checks it against the registry. To compare by hand:
 
 ```bash
-curl -s https://crates.io/api/v1/crates/vrd/0.0.12 | jq -r '.version.checksum'
+curl -s https://crates.io/api/v1/crates/vrd/0.0.15 | jq -r '.version.checksum'
 ```
 
-vrd releases are not signed yet; the repository's
+The v0.0.15 tag is signed; the crate and release files are not signed
+yet, and the repository's
 [pkg/VERIFY.md](https://github.com/sebastienrousseau/vrd/blob/main/pkg/VERIFY.md)
 describes the signing it plans.
