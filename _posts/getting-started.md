@@ -156,7 +156,7 @@ let n = rng.rand();
 
 ## Where next?
 
-- The [API guide](/documentation/) for every method and Cargo feature.
+- The [API guide](https://docs.vrdlib.com/vrd/index.html) for every method and Cargo feature.
 - The [migration guide](/migration/) if you are coming from `rand`,
   `fastrand` or an older vrd.
 - The full API reference on [docs.rs](https://docs.rs/vrd).

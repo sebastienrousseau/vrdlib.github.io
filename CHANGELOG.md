@@ -4,7 +4,17 @@
 
 All notable changes to vrdlib.com are documented here.
 
-## [0.0.2] - Unreleased
+## [0.0.3] - Unreleased
+
+### Removed
+
+- The `/documentation/` page. A zone rule 301s that path to
+  docs.vrdlib.com, so the sitemap listed a redirect and the live
+  sitemap check failed. The theme's header and footer links and the
+  getting-started link now point at
+  `https://docs.vrdlib.com/vrd/index.html` directly.
+
+## [0.0.2] - 2026-12-08
 
 ### Added
 
