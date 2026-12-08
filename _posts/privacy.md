@@ -2,7 +2,7 @@
 name: "vrd"
 short_name: "vrd"
 title: "Privacy: what vrdlib.com collects | vrd"
-description: "What happens to your data on vrdlib.com: hosting on GitHub Pages, the contact form, and the theme preference stored in your browser."
+description: "What happens to your data on vrdlib.com: hosting on Cloudflare, the contact form, and the theme preference stored in your browser."
 keywords: "vrd privacy, vrdlib.com privacy policy"
 author: "Sebastien Rousseau"
 date: "2026-10-26"
@@ -23,9 +23,10 @@ analytics.
 
 ## Who hosts it?
 
-The site is served by GitHub Pages, which processes the technical data any
-web request carries, such as your IP address, under GitHub's own privacy
-policy.
+The site is served by Cloudflare, which processes the technical data any
+web request carries, such as your IP address, under Cloudflare's own
+privacy policy. The vrd logo is loaded from cloudcdn.pro, the maintainer's
+image host, which Cloudflare also serves.
 
 ## What happens to a message I send?
 

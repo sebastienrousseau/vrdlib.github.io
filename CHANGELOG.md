@@ -8,6 +8,20 @@ All notable changes to vrdlib.com are documented here.
 
 ### Added
 
+- The site is served from Cloudflare Workers static assets
+  (`wrangler.jsonc`): `deploy-cloudflare.yml` deploys the
+  `vrdlib-preview` Worker on workers.dev from `feat/**` pushes and the
+  `vrdlib` Worker on the `vrdlib.com/*` route from `main`, after a dry
+  run on pull requests. A missing path returns the root `404.html` with
+  status 404, `/404` included (`worker/notFound.js`).
+- `scripts/prune-output.py` removes what the host must not serve: the
+  per-directory sitemap, feed, robots and manifest copies, the news
+  sitemap, `CNAME`, ssg's build caches and `/404/`. It publishes the
+  RFC 9116 `security.txt` at the root as well as in `.well-known/`
+  (ssg wrote an empty root file).
+- `mise.toml` pins ssg 0.0.77, the release CI installs.
+- Dependabot keeps the pinned GitHub Actions up to date.
+
 - `scripts/check-seo.py` runs in `make build` and fails on the URL
   defects Ahrefs Site Audit reports: internal links to `index.html` or
   `.html`, sitemap entries that are not a page's canonical URL, hreflang
@@ -18,6 +32,16 @@ All notable changes to vrdlib.com are documented here.
   ssg-themes.github.io at the pinned commit.
 
 ### Changed
+
+- The build writes `public/` instead of `docs/`, which now holds
+  `docs/WEBSITE-RUNBOOK.md`.
+- The logo and favicon come from cloudcdn.pro. `ai-plugin.json` and
+  `mcp.json` are no longer published: they named endpoints the site
+  does not have.
+- The build scripts pass ruff 0.17.6, and no function is over the
+  complexity ceilings (cyclomatic 10, cognitive 15, 60 lines).
+- The privacy and "Made with SSG" pages name Cloudflare as the host.
+- `security.txt` expires on 30 November 2027, under a year ahead.
 
 - Rebuilt the site with Static Site Generator 0.0.77, the latest
   release, replacing the 2024 Shokunin site. The layouts come from the
