@@ -35,6 +35,10 @@ All notable changes to vrdlib.com are documented here.
 
 ### Changed
 
+- The layouts come from the renamed, brand-free `entropy` theme
+  (formerly `vrdlib`) in ssg-themes.github.io. The product copy the
+  old layouts printed now lives in each page's front matter, so the
+  pages render as before.
 - `main` deploys only the Worker: the GitHub Pages workflow is removed.
   The last Pages deployment stays as the fallback until vrdlib.com is
   verified on the Worker, and the Pages site is then deleted.

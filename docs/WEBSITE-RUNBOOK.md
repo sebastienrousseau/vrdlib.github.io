@@ -73,8 +73,7 @@ doc.vrdlib.com only 301s there, keeping path and query (2026-12-08:
   owner zone script (2026-12-08 the apex sends nosniff, Referrer-Policy,
   Permissions-Policy and X-Frame-Options; the CSP with per-page script
   hashes comes from ssg's `_headers`, which Workers static assets apply.
-  The theme's CSP meta has `img-src 'self' data:`, which blocks the
-  cloudcdn.pro logo until `themes/vrdlib` allows that host).
+  The CSP meta in `themes/entropy` allows cloudcdn.pro images).
 - [ ] Cache rule for fingerprinted assets. Pending: owner zone script.
 - [ ] WAF managed rules and the scanner/method block rule. Pending: owner
   zone script.
