@@ -21,6 +21,8 @@ All notable changes to vrdlib.com are documented here.
   (ssg wrote an empty root file).
 - `mise.toml` pins ssg 0.0.77, the release CI installs.
 - Dependabot keeps the pinned GitHub Actions up to date.
+- `docs/WEBSITE-RUNBOOK.md`: `WEBSITE-STANDARD.md` part 2 for this
+  site, each line ticked with what was run and what it returned.
 
 - `scripts/check-seo.py` runs in `make build` and fails on the URL
   defects Ahrefs Site Audit reports: internal links to `index.html` or
@@ -33,6 +35,9 @@ All notable changes to vrdlib.com are documented here.
 
 ### Changed
 
+- `main` deploys only the Worker: the GitHub Pages workflow is removed.
+  The last Pages deployment stays as the fallback until vrdlib.com is
+  verified on the Worker, and the Pages site is then deleted.
 - The build writes `public/` instead of `docs/`, which now holds
   `docs/WEBSITE-RUNBOOK.md`.
 - The logo and favicon come from cloudcdn.pro. `ai-plugin.json` and

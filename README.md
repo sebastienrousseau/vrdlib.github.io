@@ -5,7 +5,7 @@ Releases adhere strictly to https://github.com/sebastienrousseau/passmcp/release
 -->
 
 <p align="center">
-  <img src="static/logo.svg" alt="vrd logo" width="128" />
+  <img src="https://cloudcdn.pro/vrd/v1/logos/vrd.svg" alt="vrd logo" width="128" />
 </p>
 
 <h1 align="center">vrdlib.com</h1>
@@ -15,7 +15,7 @@ Releases adhere strictly to https://github.com/sebastienrousseau/passmcp/release
 </p>
 
 <p align="center">
-  <a href="https://github.com/sebastienrousseau/vrdlib.github.io/actions"><img src="https://img.shields.io/github/actions/workflow/status/sebastienrousseau/vrdlib.github.io/pages.yml?style=for-the-badge&logo=github" alt="Build" height="28" /></a>
+  <a href="https://github.com/sebastienrousseau/vrdlib.github.io/actions"><img src="https://img.shields.io/github/actions/workflow/status/sebastienrousseau/vrdlib.github.io/deploy-cloudflare.yml?style=for-the-badge&logo=github" alt="Build" height="28" /></a>
   <a href="https://vrdlib.com/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fvrdlib.com&style=for-the-badge&labelColor=555555&label=vrdlib.com" alt="Website" height="28" /></a>
   <a href="https://scorecard.dev/viewer/?uri=github.com/sebastienrousseau/vrdlib.github.io"><img src="https://img.shields.io/ossf-scorecard/github.com/sebastienrousseau/vrdlib.github.io?style=for-the-badge&label=OpenSSF%20Scorecard&logo=openssf" alt="OpenSSF Scorecard" height="28" /></a>
   <a href="LICENSE-MIT"><img src="https://img.shields.io/badge/license-Apache--2.0%20OR%20MIT-blue.svg?style=for-the-badge" alt="License: Apache-2.0 OR MIT" height="28" /></a>
