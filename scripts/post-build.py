@@ -7,6 +7,8 @@
 - Replaces the dev-server origin ssg leaves in some links with base_url.
 - Points the logo and favicon at cloudcdn.pro, where every image the
   site shows is served from (the theme links /logo.svg).
+- Points the theme's /documentation/ links at the docs host, where the
+  API guide lives (the site has no /documentation/ page).
 - Writes one sitemap.xml for the whole site, dated by the last commit,
   so a rebuild of the same commit produces the same file.
 - Writes llms.txt, and copies robots.txt, .well-known/,
@@ -33,6 +35,9 @@ OUT = Path(CONFIG["output_dir"])
 SKIP_IN_SITEMAP = {"404", "offline", "thanks"}
 CANONICAL = re.compile(r'<link rel="canonical" href="([^"]+)"\s*/?>')
 LOGO = "https://cloudcdn.pro/vrd/v1/logos/vrd.svg"
+# The API guide lives on the docs host; a zone rule 301s /documentation/
+# there, so the theme's header and footer links point at it directly.
+DOCS = "https://docs.vrdlib.com/vrd/index.html"
 
 
 def last_commit_date() -> str:
@@ -66,6 +71,7 @@ def fix_page(page: Path) -> str | None:
     for dev in ("http://127.0.0.1:8000", "http://localhost:8000"):
         text = text.replace(dev, BASE)
     text = text.replace('="/logo.svg"', f'="{LOGO}"')
+    text = text.replace('href="/documentation/"', f'href="{DOCS}"')
     m = CANONICAL.search(text)
     url = m.group(1) if m else None
     if url:
