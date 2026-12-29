@@ -17,6 +17,9 @@ doc.vrdlib.com only 301s there, keeping path and query (2026-12-08:
 `https://docs.vrdlib.com/x/?q=1`).
 
 ## 1. Hosting and deploy
+- [x] Workers named by product and type
+  (2026-12-29: `vrdlib` is now `vrdlib-site` and `vrdlib-preview` is now
+  `vrdlib-site-preview`; earlier entries use the old names.)
 - [x] wrangler config: preview and env.production, route vrdlib.com/*
   (`wrangler.jsonc`: `vrdlib-preview` on workers.dev, `env.production`
   `vrdlib` with route `vrdlib.com/*`, zone_name `vrdlib.com`;
