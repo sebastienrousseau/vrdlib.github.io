@@ -191,8 +191,8 @@ tool beyond ssg, approved by the maintainer on 2026-12-07; run the same
 check locally with `pipx run --spec reuse==6.3.0 reuse lint`.
 `.github/workflows/deploy-cloudflare.yml` validates `wrangler.jsonc`
 with a dry run on pull requests, deploys `public/` to the
-`vrdlib-preview` Worker on workers.dev from `feat/**` pushes, and to the
-`vrdlib` Worker on the `vrdlib.com/*` route from `main`.
+`vrdlib-site-preview` Worker on workers.dev from `feat/**` pushes, and to the
+`vrdlib-site` Worker on the `vrdlib.com/*` route from `main`.
 `worker/notFound.js` answers `/404` with a 404 status; every other path
 is served by static assets. `docs/WEBSITE-RUNBOOK.md` records the
 checks of `WEBSITE-STANDARD.md` for this site.

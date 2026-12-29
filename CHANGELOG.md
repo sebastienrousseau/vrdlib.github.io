@@ -14,6 +14,12 @@ All notable changes to vrdlib.com are documented here.
   getting-started link now point at
   `https://docs.vrdlib.com/vrd/index.html` directly.
 
+### Changed
+
+- The Cloudflare Workers say what they are: `vrdlib` is now `vrdlib-site` and
+  `vrdlib-preview` is now `vrdlib-site-preview`. The route and the site are
+  unchanged.
+
 ## [0.0.2] - 2026-12-08
 
 ### Added
